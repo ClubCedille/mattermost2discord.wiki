@@ -1,3 +1,3 @@
 ## Schéma initial du projet
 
-![schéma du projet](https://ibb.co/pvDpWcc)
+![](https://i.ibb.co/1fVxs11/Screenshot-2020-11-16-205843.png)
